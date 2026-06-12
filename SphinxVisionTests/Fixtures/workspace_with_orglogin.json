@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ws-001",
+    "name": "Acme Corp Platform",
+    "slug": "acme-platform",
+    "orgLogin": "acme",
+    "logoUrl": "https://example.com/acme-logo.png"
+  }
+]

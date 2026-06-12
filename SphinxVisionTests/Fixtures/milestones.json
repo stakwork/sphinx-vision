@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ms-001",
+    "name": "Alpha Release",
+    "initiativeId": "init-001",
+    "order": 1,
+    "dueDate": "2025-06-01"
+  },
+  {
+    "id": "ms-002",
+    "name": "Beta Release",
+    "initiativeId": "init-001",
+    "order": 2,
+    "dueDate": "2025-09-01"
+  },
+  {
+    "id": "ms-003",
+    "name": "GA Release",
+    "initiativeId": "init-002",
+    "order": 1,
+    "dueDate": "2025-12-01"
+  }
+]

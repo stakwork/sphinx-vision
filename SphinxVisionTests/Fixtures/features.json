@@ -1,0 +1,40 @@
+{
+  "features": [
+    {
+      "id": "feat-001",
+      "name": "Authentication Flow",
+      "brief": "Implement JWT auth flow",
+      "status": "IN_PROGRESS",
+      "priority": "HIGH",
+      "workspaceId": "ws-001",
+      "initiativeId": "init-001",
+      "milestoneId": "ms-001",
+      "assigneeName": "Alice Smith"
+    },
+    {
+      "id": "feat-002",
+      "name": "Dashboard UI",
+      "brief": "Build main dashboard",
+      "status": "TODO",
+      "priority": "MEDIUM",
+      "workspaceId": "ws-001",
+      "initiativeId": "init-002",
+      "milestoneId": "ms-003",
+      "assigneeName": "Bob Jones"
+    },
+    {
+      "id": "feat-003",
+      "name": "Data Pipeline",
+      "brief": "ETL pipeline for analytics",
+      "status": "DONE",
+      "priority": "LOW",
+      "workspaceId": "ws-001",
+      "initiativeId": "init-001",
+      "milestoneId": "ms-002",
+      "assigneeName": ""
+    }
+  ],
+  "page": 1,
+  "total": 1,
+  "totalItems": 3
+}

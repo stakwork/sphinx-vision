@@ -1,0 +1,20 @@
+[
+  {
+    "id": "init-001",
+    "name": "Core Infrastructure",
+    "description": "Foundation systems and base platform work",
+    "workspaceId": "ws-001"
+  },
+  {
+    "id": "init-002",
+    "name": "User Experience",
+    "description": "UX improvements and design system",
+    "workspaceId": "ws-001"
+  },
+  {
+    "id": "init-003",
+    "name": "Data Platform",
+    "description": "Data pipeline and analytics work",
+    "workspaceId": "ws-001"
+  }
+]

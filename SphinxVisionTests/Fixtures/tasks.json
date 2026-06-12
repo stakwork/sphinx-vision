@@ -1,0 +1,51 @@
+{
+  "tasks": [
+    {
+      "id": "task-001",
+      "name": "Design auth screens",
+      "description": "Create Figma mockups for login and signup screens",
+      "status": "DONE",
+      "priority": "HIGH",
+      "featureId": "feat-001",
+      "workspaceId": "ws-001",
+      "assigneeName": "Alice Smith",
+      "dependsOnTaskIds": []
+    },
+    {
+      "id": "task-002",
+      "name": "Implement JWT handler",
+      "description": "Write Swift JWT encode/decode logic",
+      "status": "IN_PROGRESS",
+      "priority": "HIGH",
+      "featureId": "feat-001",
+      "workspaceId": "ws-001",
+      "assigneeName": "Bob Jones",
+      "dependsOnTaskIds": ["task-001"]
+    },
+    {
+      "id": "task-003",
+      "name": "Write unit tests",
+      "description": "Cover JWT edge cases",
+      "status": "TODO",
+      "priority": "MEDIUM",
+      "featureId": "feat-001",
+      "workspaceId": "ws-001",
+      "assigneeName": "",
+      "dependsOnTaskIds": ["task-002"]
+    },
+    {
+      "id": "task-004",
+      "name": "Deploy to staging",
+      "description": "Push auth service to staging env",
+      "status": "BLOCKED",
+      "priority": "CRITICAL",
+      "featureId": "feat-001",
+      "workspaceId": "ws-001",
+      "assigneeName": "Alice Smith",
+      "dependsOnTaskIds": []
+    }
+  ],
+  "page": 1,
+  "total": 1,
+  "totalItems": 4
+}
